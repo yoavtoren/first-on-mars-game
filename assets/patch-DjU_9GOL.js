@@ -1,0 +1,1 @@
+export{t as PATCH_SVG}from"./patch-DFZlAc6K.js";
