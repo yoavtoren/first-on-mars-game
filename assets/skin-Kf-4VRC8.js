@@ -1,0 +1,1 @@
+export{r as stone}from"./skin-B4BPmvoT.js";
